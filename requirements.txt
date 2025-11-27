@@ -1,0 +1,8 @@
+google-adk
+mcp
+vnstock
+python-telegram-bot
+psycopg2-binary
+python-dotenv
+asyncio
+pandas

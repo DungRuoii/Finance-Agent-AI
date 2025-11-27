@@ -1,0 +1,1547 @@
+2025-11-26 21:09:22,153 - INFO - \u2705 VnStockHandler imported successfully
+2025-11-26 21:09:22,153 - INFO - Initializing VnStock Handler...
+2025-11-26 21:09:22,154 - INFO - \u2705 VnStockHandler initialized
+2025-11-26 21:09:22,154 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:09:22,154 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:09:22,154 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:18:08,971 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:18:09,117 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:18:09,120 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:18:09,702 - DEBUG - vnii package not available
+2025-11-26 21:18:09,717 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:18:10,145 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:18:10,190 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:18:10,614 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-26 21:18:10,734 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-26 21:18:10,742 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:18:10,743 - DEBUG - interactive is False
+2025-11-26 21:18:10,743 - DEBUG - platform is win32
+2025-11-26 21:18:10,783 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:18:10,786 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-26 21:18:11,189 - DEBUG - \u2713 Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-26 21:18:11,195 - DEBUG - \u2713 Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-26 21:18:11,199 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:18:11,829 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-26 21:18:11,933 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:18:12,505 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-26 21:18:12,526 - DEBUG - \u2713 Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-26 21:18:12,529 - DEBUG - \u2713 Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-26 21:18:12,529 - DEBUG - \u2713 Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-26 21:18:12,530 - DEBUG - \u2713 Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-26 21:18:12,538 - DEBUG - \u2713 Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-26 21:18:12,547 - DEBUG - \u2713 Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-26 21:18:12,548 - DEBUG - \u2713 Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-26 21:18:12,552 - DEBUG - \u2713 Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-26 21:18:12,554 - DEBUG - \u2713 Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-26 21:18:12,555 - DEBUG - \u2713 Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-26 21:18:12,555 - INFO - \u2705 VnStockHandler imported successfully
+2025-11-26 21:18:12,555 - INFO - Initializing VnStock Handler...
+2025-11-26 21:18:12,556 - INFO - \u2705 VnStockHandler initialized successfully
+2025-11-26 21:18:12,556 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-26 21:18:12,556 - INFO - MCP Server instance created
+2025-11-26 21:18:12,556 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:18:12,557 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:18:12,557 - INFO - ============================================================
+2025-11-26 21:18:12,557 - INFO - Stock Info MCP Server starting...
+2025-11-26 21:18:12,557 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-26 21:18:12,557 - INFO - Working directory: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info
+2025-11-26 21:18:12,557 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-26 21:18:12,558 - INFO - ============================================================
+2025-11-26 21:18:12,558 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:18:12,559 - INFO - Starting MCP server...
+2025-11-26 21:18:12,564 - INFO - \u2705 stdio connection established
+2025-11-26 21:18:12,564 - INFO - Running server with initialization options
+2025-11-26 21:19:16,877 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:19:17,023 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:19:17,025 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:19:17,541 - DEBUG - vnii package not available
+2025-11-26 21:19:17,556 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:19:17,977 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:19:17,979 - ERROR - \u274c Failed to import VnStockHandler: 'charmap' codec can't encode character '\U0001f44b' in position 0: character maps to <undefined>
+2025-11-26 21:21:15,525 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:21:15,673 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:21:15,676 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:21:16,203 - DEBUG - vnii package not available
+2025-11-26 21:21:16,210 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:21:16,629 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:21:16,630 - ERROR - \u274c Failed to import VnStockHandler: 'charmap' codec can't encode character '\U0001f44b' in position 0: character maps to <undefined>
+2025-11-26 21:23:12,970 - INFO - Server interrupted by user
+2025-11-26 21:23:45,446 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:23:45,598 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:23:45,600 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:23:46,126 - DEBUG - vnii package not available
+2025-11-26 21:23:46,133 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:23:46,558 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:23:46,603 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:23:47,027 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-26 21:23:47,132 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-26 21:23:47,138 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:23:47,139 - DEBUG - interactive is False
+2025-11-26 21:23:47,139 - DEBUG - platform is win32
+2025-11-26 21:23:47,175 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:23:47,178 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-26 21:23:47,586 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-26 21:23:47,592 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-26 21:23:47,595 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:23:48,157 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-26 21:23:48,249 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:23:48,769 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-26 21:23:48,803 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-26 21:23:48,806 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-26 21:23:48,806 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-26 21:23:48,808 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-26 21:23:48,817 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-26 21:23:48,826 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-26 21:23:48,827 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-26 21:23:48,831 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-26 21:23:48,832 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-26 21:23:48,834 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-26 21:23:48,834 - INFO - ✅ VnStockHandler imported successfully
+2025-11-26 21:23:48,834 - INFO - Initializing VnStock Handler...
+2025-11-26 21:23:48,834 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-26 21:23:48,835 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-26 21:23:48,835 - INFO - MCP Server instance created
+2025-11-26 21:23:48,835 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:23:48,835 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:23:48,835 - INFO - ============================================================
+2025-11-26 21:23:48,835 - INFO - Stock Info MCP Server starting...
+2025-11-26 21:23:48,836 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-26 21:23:48,836 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-26 21:23:48,836 - INFO - ============================================================
+2025-11-26 21:23:48,836 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:23:48,837 - INFO - Starting MCP server...
+2025-11-26 21:23:48,837 - ERROR - Fatal server error: '_io.BufferedWriter' object has no attribute 'buffer'
+Traceback (most recent call last):
+  File "D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py", line 210, in run_server
+    async with mcp.server.stdio.stdio_server() as (read_stream, write_stream):
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\mcp\server\stdio.py", line 49, in stdio_server
+    stdout = anyio.wrap_file(TextIOWrapper(sys.stdout.buffer, encoding="utf-8"))
+                                           ^^^^^^^^^^^^^^^^^
+  File "<frozen codecs>", line 412, in __getattr__
+AttributeError: '_io.BufferedWriter' object has no attribute 'buffer'
+2025-11-26 21:23:48,840 - ERROR - Unhandled exception: '_io.BufferedWriter' object has no attribute 'buffer'
+Traceback (most recent call last):
+  File "D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py", line 252, in main
+    asyncio.run(run_server())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py", line 210, in run_server
+    async with mcp.server.stdio.stdio_server() as (read_stream, write_stream):
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\mcp\server\stdio.py", line 49, in stdio_server
+    stdout = anyio.wrap_file(TextIOWrapper(sys.stdout.buffer, encoding="utf-8"))
+                                           ^^^^^^^^^^^^^^^^^
+  File "<frozen codecs>", line 412, in __getattr__
+AttributeError: '_io.BufferedWriter' object has no attribute 'buffer'
+2025-11-26 21:25:00,348 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:25:00,494 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:25:00,496 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:25:01,028 - DEBUG - vnii package not available
+2025-11-26 21:25:01,043 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:25:01,493 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:25:01,537 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:25:01,943 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-26 21:25:02,056 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-26 21:25:02,063 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:25:02,065 - DEBUG - interactive is False
+2025-11-26 21:25:02,065 - DEBUG - platform is win32
+2025-11-26 21:25:02,106 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:25:02,109 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-26 21:25:02,531 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-26 21:25:02,537 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-26 21:25:02,541 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:25:03,126 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-26 21:25:03,231 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:25:03,773 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-26 21:25:03,802 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-26 21:25:03,805 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-26 21:25:03,805 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-26 21:25:03,807 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-26 21:25:03,816 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-26 21:25:03,825 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-26 21:25:03,826 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-26 21:25:03,830 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-26 21:25:03,831 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-26 21:25:03,832 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-26 21:25:03,832 - INFO - ✅ VnStockHandler imported successfully
+2025-11-26 21:25:03,833 - INFO - Initializing VnStock Handler...
+2025-11-26 21:25:03,833 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-26 21:25:03,833 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-26 21:25:03,834 - INFO - MCP Server instance created
+2025-11-26 21:25:03,834 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:25:03,834 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:25:03,834 - INFO - ============================================================
+2025-11-26 21:25:03,834 - INFO - Stock Info MCP Server starting...
+2025-11-26 21:25:03,834 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-26 21:25:03,835 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-26 21:25:03,835 - INFO - ============================================================
+2025-11-26 21:25:03,835 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:25:03,836 - INFO - Starting MCP server...
+2025-11-26 21:25:03,841 - INFO - ✅ stdio connection established
+2025-11-26 21:25:03,842 - INFO - Running server with initialization options
+2025-11-26 21:25:20,091 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:25:20,246 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:25:20,248 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:25:20,773 - DEBUG - vnii package not available
+2025-11-26 21:25:20,787 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:25:21,209 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:25:21,211 - ERROR - ❌ Failed to import VnStockHandler: 'charmap' codec can't encode character '\U0001f44b' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py", line 47, in <module>
+    from vnstock_handler import VnStockHandler
+  File "D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\vnstock_handler.py", line 2, in <module>
+    from vnstock import Vnstock, Listing
+  File "D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\vnstock\__init__.py", line 1, in <module>
+    import vnai
+  File "D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\vnai\__init__.py", line 125, in <module>
+    core = Core()
+  File "D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\vnai\__init__.py", line 39, in __init__
+    self.initialize()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\vnai\__init__.py", line 67, in initialize
+    present()
+    ~~~~~~~^^
+  File "D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\vnai\scope\promo.py", line 268, in present
+    manager.present_content(context=context, ad_category=ad_category)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\vnai\scope\promo.py", line 172, in present_content
+    print(fallback["simple"])
+    ~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f44b' in position 0: character maps to <undefined>
+2025-11-26 21:27:33,260 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:27:33,412 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:27:33,414 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:27:33,940 - DEBUG - vnii package not available
+2025-11-26 21:27:33,947 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:27:34,395 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:27:34,438 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:27:34,868 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-26 21:27:34,974 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-26 21:27:34,980 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:27:34,982 - DEBUG - interactive is False
+2025-11-26 21:27:34,982 - DEBUG - platform is win32
+2025-11-26 21:27:35,021 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:27:35,024 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-26 21:27:35,442 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-26 21:27:35,448 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-26 21:27:35,452 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:27:36,059 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-26 21:27:36,146 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:27:36,719 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-26 21:27:36,739 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-26 21:27:36,742 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-26 21:27:36,742 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-26 21:27:36,743 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-26 21:27:36,751 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-26 21:27:36,760 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-26 21:27:36,761 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-26 21:27:36,764 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-26 21:27:36,766 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-26 21:27:36,767 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-26 21:27:36,767 - INFO - ✅ VnStockHandler imported successfully
+2025-11-26 21:27:36,768 - INFO - Initializing VnStock Handler...
+2025-11-26 21:27:36,768 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-26 21:27:36,768 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-26 21:27:36,769 - INFO - MCP Server instance created
+2025-11-26 21:27:36,769 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:27:36,769 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:27:36,769 - INFO - ============================================================
+2025-11-26 21:27:36,769 - INFO - Stock Info MCP Server starting...
+2025-11-26 21:27:36,769 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-26 21:27:36,769 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-26 21:27:36,770 - INFO - ============================================================
+2025-11-26 21:27:36,770 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:27:36,771 - INFO - Starting MCP server...
+2025-11-26 21:27:36,775 - INFO - ✅ stdio connection established
+2025-11-26 21:27:36,776 - INFO - Running server with initialization options
+2025-11-26 21:27:36,782 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-26 21:27:36,783 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x000002CC2669BED0>
+2025-11-26 21:27:36,783 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:27:36,784 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:27:36,784 - INFO - Client requested tool list
+2025-11-26 21:27:36,784 - INFO - Returning 3 tools
+2025-11-26 21:27:36,784 - DEBUG - Response sent
+2025-11-26 21:28:04,131 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:28:04,277 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:28:04,279 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:28:04,812 - DEBUG - vnii package not available
+2025-11-26 21:28:04,827 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:28:05,237 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:28:05,279 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:28:05,689 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-26 21:28:05,790 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-26 21:28:05,795 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:28:05,797 - DEBUG - interactive is False
+2025-11-26 21:28:05,797 - DEBUG - platform is win32
+2025-11-26 21:28:05,833 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:28:05,836 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-26 21:28:06,251 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-26 21:28:06,257 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-26 21:28:06,261 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:28:06,791 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-26 21:28:06,877 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:28:07,410 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-26 21:28:07,446 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-26 21:28:07,449 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-26 21:28:07,449 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-26 21:28:07,450 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-26 21:28:07,458 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-26 21:28:07,467 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-26 21:28:07,468 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-26 21:28:07,472 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-26 21:28:07,473 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-26 21:28:07,475 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-26 21:28:07,475 - INFO - ✅ VnStockHandler imported successfully
+2025-11-26 21:28:07,475 - INFO - Initializing VnStock Handler...
+2025-11-26 21:28:07,475 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-26 21:28:07,476 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-26 21:28:07,476 - INFO - MCP Server instance created
+2025-11-26 21:28:07,476 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:28:07,476 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:28:07,476 - INFO - ============================================================
+2025-11-26 21:28:07,476 - INFO - Stock Info MCP Server starting...
+2025-11-26 21:28:07,477 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-26 21:28:07,477 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-26 21:28:07,477 - INFO - ============================================================
+2025-11-26 21:28:07,477 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:28:07,478 - INFO - Starting MCP server...
+2025-11-26 21:28:07,483 - INFO - ✅ stdio connection established
+2025-11-26 21:28:07,484 - INFO - Running server with initialization options
+2025-11-26 21:28:07,489 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-26 21:28:07,489 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x00000184EF36BED0>
+2025-11-26 21:28:07,490 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:28:07,490 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:28:07,490 - INFO - Client requested tool list
+2025-11-26 21:28:07,490 - INFO - Returning 3 tools
+2025-11-26 21:28:07,491 - DEBUG - Response sent
+2025-11-26 21:28:09,346 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x00000184EF36BD90>
+2025-11-26 21:28:09,346 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:28:09,346 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:28:09,346 - INFO - Client requested tool list
+2025-11-26 21:28:09,346 - INFO - Returning 3 tools
+2025-11-26 21:28:09,347 - DEBUG - Response sent
+2025-11-26 21:28:09,349 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x00000184EF2E7100>
+2025-11-26 21:28:09,349 - INFO - Processing request of type CallToolRequest
+2025-11-26 21:28:09,350 - DEBUG - Dispatching request of type CallToolRequest
+2025-11-26 21:28:09,351 - INFO - Tool called: get_stock_info with args: {'symbol': 'FPT'}
+2025-11-26 21:28:09,351 - INFO - Fetching stock info for: FPT
+2025-11-26 21:28:09,353 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-26 21:28:09,988 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-26 21:28:10,028 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-26 21:28:10,697 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-26 21:28:10,741 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-26 21:28:11,557 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-26 21:28:11,597 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-26 21:28:12,231 - DEBUG - https://trading.vietcap.com.vn:443 "POST /api/chart/OHLCChart/gap-chart HTTP/1.1" 200 None
+2025-11-26 21:28:12,255 - ERROR - Error executing tool get_stock_info: Object of type DataFrame is not JSON serializable
+Traceback (most recent call last):
+  File "D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py", line 173, in call_tool
+    response_text = json.dumps(result, ensure_ascii=False, indent=2)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type DataFrame is not JSON serializable
+2025-11-26 21:28:12,271 - DEBUG - Response sent
+2025-11-26 21:28:12,272 - INFO - Warning: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+2025-11-26 21:28:12,275 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x00000184EF2E7CE0>
+2025-11-26 21:28:12,275 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:28:12,275 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:28:12,275 - INFO - Client requested tool list
+2025-11-26 21:28:12,275 - INFO - Returning 3 tools
+2025-11-26 21:28:12,276 - DEBUG - Response sent
+2025-11-26 21:29:22,020 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:29:22,166 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:29:22,168 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:29:22,749 - DEBUG - vnii package not available
+2025-11-26 21:29:22,764 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:29:23,246 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:29:23,311 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:29:23,773 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-26 21:29:23,878 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-26 21:29:23,883 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:29:23,885 - DEBUG - interactive is False
+2025-11-26 21:29:23,885 - DEBUG - platform is win32
+2025-11-26 21:29:23,920 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:29:23,923 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-26 21:29:24,348 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-26 21:29:24,354 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-26 21:29:24,358 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:29:24,981 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-26 21:29:25,085 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:29:25,624 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-26 21:29:25,641 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-26 21:29:25,643 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-26 21:29:25,644 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-26 21:29:25,644 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-26 21:29:25,653 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-26 21:29:25,662 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-26 21:29:25,663 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-26 21:29:25,667 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-26 21:29:25,668 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-26 21:29:25,669 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-26 21:29:25,669 - INFO - ✅ VnStockHandler imported successfully
+2025-11-26 21:29:25,669 - INFO - Initializing VnStock Handler...
+2025-11-26 21:29:25,670 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-26 21:29:25,670 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-26 21:29:25,670 - INFO - MCP Server instance created
+2025-11-26 21:29:25,670 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:29:25,670 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:29:25,671 - INFO - ============================================================
+2025-11-26 21:29:25,671 - INFO - Stock Info MCP Server starting...
+2025-11-26 21:29:25,671 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-26 21:29:25,671 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-26 21:29:25,671 - INFO - ============================================================
+2025-11-26 21:29:25,672 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:29:25,673 - INFO - Starting MCP server...
+2025-11-26 21:29:25,677 - INFO - ✅ stdio connection established
+2025-11-26 21:29:25,678 - INFO - Running server with initialization options
+2025-11-26 21:29:25,683 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-26 21:29:25,684 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000017870F1BED0>
+2025-11-26 21:29:25,684 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:29:25,684 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:29:25,684 - INFO - Client requested tool list
+2025-11-26 21:29:25,684 - INFO - Returning 3 tools
+2025-11-26 21:29:25,685 - DEBUG - Response sent
+2025-11-26 21:29:27,682 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000017870F1BD90>
+2025-11-26 21:29:27,682 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:29:27,682 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:29:27,682 - INFO - Client requested tool list
+2025-11-26 21:29:27,682 - INFO - Returning 3 tools
+2025-11-26 21:29:27,683 - DEBUG - Response sent
+2025-11-26 21:29:27,685 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000017870E97100>
+2025-11-26 21:29:27,685 - INFO - Processing request of type CallToolRequest
+2025-11-26 21:29:27,685 - DEBUG - Dispatching request of type CallToolRequest
+2025-11-26 21:29:27,687 - INFO - Tool called: get_stock_info with args: {'symbol': 'FPT'}
+2025-11-26 21:29:27,687 - INFO - Fetching stock info for: FPT
+2025-11-26 21:29:27,688 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-26 21:29:28,313 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-26 21:29:28,347 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-26 21:29:28,972 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-26 21:29:29,007 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-26 21:29:29,701 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-26 21:29:29,746 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-26 21:29:30,368 - DEBUG - https://trading.vietcap.com.vn:443 "POST /api/chart/OHLCChart/gap-chart HTTP/1.1" 200 None
+2025-11-26 21:29:30,392 - ERROR - Error executing tool get_stock_info: Object of type DataFrame is not JSON serializable
+Traceback (most recent call last):
+  File "D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py", line 173, in call_tool
+    response_text = json.dumps(result, ensure_ascii=False, indent=2)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type DataFrame is not JSON serializable
+2025-11-26 21:29:30,394 - DEBUG - Response sent
+2025-11-26 21:29:30,394 - INFO - Warning: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+2025-11-26 21:29:30,397 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000017870E97CE0>
+2025-11-26 21:29:30,398 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:29:30,398 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:29:30,398 - INFO - Client requested tool list
+2025-11-26 21:29:30,398 - INFO - Returning 3 tools
+2025-11-26 21:29:30,399 - DEBUG - Response sent
+2025-11-26 21:29:55,769 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:29:55,918 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:29:55,920 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:29:56,445 - DEBUG - vnii package not available
+2025-11-26 21:29:56,460 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:29:56,882 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:29:56,924 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:29:57,327 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-26 21:29:57,434 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-26 21:29:57,439 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:29:57,440 - DEBUG - interactive is False
+2025-11-26 21:29:57,441 - DEBUG - platform is win32
+2025-11-26 21:29:57,481 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:29:57,484 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-26 21:29:57,893 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-26 21:29:57,899 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-26 21:29:57,903 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:29:58,485 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-26 21:29:58,582 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:29:59,156 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-26 21:29:59,186 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-26 21:29:59,189 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-26 21:29:59,189 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-26 21:29:59,190 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-26 21:29:59,198 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-26 21:29:59,207 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-26 21:29:59,208 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-26 21:29:59,212 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-26 21:29:59,213 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-26 21:29:59,214 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-26 21:29:59,215 - INFO - ✅ VnStockHandler imported successfully
+2025-11-26 21:29:59,215 - INFO - Initializing VnStock Handler...
+2025-11-26 21:29:59,215 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-26 21:29:59,215 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-26 21:29:59,216 - INFO - MCP Server instance created
+2025-11-26 21:29:59,216 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:29:59,216 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:29:59,216 - INFO - ============================================================
+2025-11-26 21:29:59,216 - INFO - Stock Info MCP Server starting...
+2025-11-26 21:29:59,216 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-26 21:29:59,217 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-26 21:29:59,217 - INFO - ============================================================
+2025-11-26 21:29:59,217 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:29:59,218 - INFO - Starting MCP server...
+2025-11-26 21:29:59,223 - INFO - ✅ stdio connection established
+2025-11-26 21:29:59,223 - INFO - Running server with initialization options
+2025-11-26 21:29:59,228 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-26 21:29:59,229 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x000002649A4EBED0>
+2025-11-26 21:29:59,229 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:29:59,229 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:29:59,230 - INFO - Client requested tool list
+2025-11-26 21:29:59,230 - INFO - Returning 3 tools
+2025-11-26 21:29:59,230 - DEBUG - Response sent
+2025-11-26 21:30:47,785 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:30:47,936 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:30:47,938 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:30:48,474 - DEBUG - vnii package not available
+2025-11-26 21:30:48,488 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:30:48,907 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:30:48,949 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:30:49,360 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-26 21:30:49,465 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-26 21:30:49,471 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:30:49,472 - DEBUG - interactive is False
+2025-11-26 21:30:49,472 - DEBUG - platform is win32
+2025-11-26 21:30:49,511 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:30:49,513 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-26 21:30:49,928 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-26 21:30:49,934 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-26 21:30:49,938 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:30:50,514 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-26 21:30:50,611 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:30:51,117 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-26 21:30:51,134 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-26 21:30:51,136 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-26 21:30:51,136 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-26 21:30:51,137 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-26 21:30:51,144 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-26 21:30:51,153 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-26 21:30:51,154 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-26 21:30:51,158 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-26 21:30:51,159 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-26 21:30:51,160 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-26 21:30:51,160 - INFO - ✅ VnStockHandler imported successfully
+2025-11-26 21:30:51,161 - INFO - Initializing VnStock Handler...
+2025-11-26 21:30:51,161 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-26 21:30:51,161 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-26 21:30:51,162 - INFO - MCP Server instance created
+2025-11-26 21:30:51,162 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:30:51,162 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:30:51,162 - INFO - ============================================================
+2025-11-26 21:30:51,162 - INFO - Stock Info MCP Server starting...
+2025-11-26 21:30:51,162 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-26 21:30:51,162 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-26 21:30:51,163 - INFO - ============================================================
+2025-11-26 21:30:51,163 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:30:51,164 - INFO - Starting MCP server...
+2025-11-26 21:30:51,168 - INFO - ✅ stdio connection established
+2025-11-26 21:30:51,169 - INFO - Running server with initialization options
+2025-11-26 21:30:51,174 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-26 21:30:51,175 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000011420DDBED0>
+2025-11-26 21:30:51,175 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:30:51,175 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:30:51,175 - INFO - Client requested tool list
+2025-11-26 21:30:51,176 - INFO - Returning 3 tools
+2025-11-26 21:30:51,176 - DEBUG - Response sent
+2025-11-26 21:31:33,152 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:31:33,302 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:31:33,305 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:31:33,827 - DEBUG - vnii package not available
+2025-11-26 21:31:33,844 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:31:34,284 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:31:34,328 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:31:34,770 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-26 21:31:34,889 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-26 21:31:34,894 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:31:34,895 - DEBUG - interactive is False
+2025-11-26 21:31:34,895 - DEBUG - platform is win32
+2025-11-26 21:31:34,934 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:31:34,937 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-26 21:31:35,374 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-26 21:31:35,380 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-26 21:31:35,384 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:31:35,943 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-26 21:31:36,040 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:31:36,620 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-26 21:31:36,636 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-26 21:31:36,638 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-26 21:31:36,639 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-26 21:31:36,639 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-26 21:31:36,647 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-26 21:31:36,655 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-26 21:31:36,656 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-26 21:31:36,660 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-26 21:31:36,661 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-26 21:31:36,663 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-26 21:31:36,663 - INFO - ✅ VnStockHandler imported successfully
+2025-11-26 21:31:36,663 - INFO - Initializing VnStock Handler...
+2025-11-26 21:31:36,664 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-26 21:31:36,664 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-26 21:31:36,664 - INFO - MCP Server instance created
+2025-11-26 21:31:36,664 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:31:36,664 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:31:36,664 - INFO - ============================================================
+2025-11-26 21:31:36,664 - INFO - Stock Info MCP Server starting...
+2025-11-26 21:31:36,665 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-26 21:31:36,665 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-26 21:31:36,665 - INFO - ============================================================
+2025-11-26 21:31:36,665 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:31:36,666 - INFO - Starting MCP server...
+2025-11-26 21:31:36,671 - INFO - ✅ stdio connection established
+2025-11-26 21:31:36,672 - INFO - Running server with initialization options
+2025-11-26 21:31:36,676 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-26 21:31:36,677 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000021607CEBED0>
+2025-11-26 21:31:36,677 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:31:36,678 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:31:36,678 - INFO - Client requested tool list
+2025-11-26 21:31:36,678 - INFO - Returning 3 tools
+2025-11-26 21:31:36,678 - DEBUG - Response sent
+2025-11-26 21:33:12,433 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:33:12,580 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:33:12,582 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:33:13,164 - DEBUG - vnii package not available
+2025-11-26 21:33:13,179 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:33:13,613 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:33:13,655 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:33:14,076 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-26 21:33:14,179 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-26 21:33:14,185 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:33:14,186 - DEBUG - interactive is False
+2025-11-26 21:33:14,186 - DEBUG - platform is win32
+2025-11-26 21:33:14,226 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:33:14,229 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-26 21:33:14,636 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-26 21:33:14,642 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-26 21:33:14,646 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:33:15,187 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-26 21:33:15,271 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:33:15,863 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-26 21:33:15,881 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-26 21:33:15,883 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-26 21:33:15,883 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-26 21:33:15,884 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-26 21:33:15,892 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-26 21:33:15,900 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-26 21:33:15,901 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-26 21:33:15,905 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-26 21:33:15,906 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-26 21:33:15,908 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-26 21:33:15,908 - INFO - ✅ VnStockHandler imported successfully
+2025-11-26 21:33:15,908 - INFO - Initializing VnStock Handler...
+2025-11-26 21:33:15,908 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-26 21:33:15,909 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-26 21:33:15,909 - INFO - MCP Server instance created
+2025-11-26 21:33:15,909 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:33:15,909 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:33:15,909 - INFO - ============================================================
+2025-11-26 21:33:15,909 - INFO - Stock Info MCP Server starting...
+2025-11-26 21:33:15,910 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-26 21:33:15,910 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-26 21:33:15,910 - INFO - ============================================================
+2025-11-26 21:33:15,910 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:33:15,911 - INFO - Starting MCP server...
+2025-11-26 21:33:15,916 - INFO - ✅ stdio connection established
+2025-11-26 21:33:15,916 - INFO - Running server with initialization options
+2025-11-26 21:33:15,922 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-26 21:33:15,922 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x00000208DFD6BED0>
+2025-11-26 21:33:15,923 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:33:15,923 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:33:15,923 - INFO - Client requested tool list
+2025-11-26 21:33:15,923 - INFO - Returning 3 tools
+2025-11-26 21:33:15,924 - DEBUG - Response sent
+2025-11-26 21:34:47,401 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:34:47,552 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:34:47,555 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:34:48,159 - DEBUG - vnii package not available
+2025-11-26 21:34:48,174 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:34:48,609 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:34:48,652 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:34:49,059 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-26 21:34:49,163 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-26 21:34:49,169 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:34:49,170 - DEBUG - interactive is False
+2025-11-26 21:34:49,170 - DEBUG - platform is win32
+2025-11-26 21:34:49,212 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:34:49,215 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-26 21:34:49,637 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-26 21:34:49,643 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-26 21:34:49,647 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:34:50,211 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-26 21:34:50,307 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:34:50,890 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-26 21:34:50,924 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-26 21:34:50,927 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-26 21:34:50,927 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-26 21:34:50,928 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-26 21:34:50,936 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-26 21:34:50,946 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-26 21:34:50,947 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-26 21:34:50,951 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-26 21:34:50,952 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-26 21:34:50,953 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-26 21:34:50,953 - INFO - ✅ VnStockHandler imported successfully
+2025-11-26 21:34:50,954 - INFO - Initializing VnStock Handler...
+2025-11-26 21:34:50,954 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-26 21:34:50,954 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-26 21:34:50,954 - INFO - MCP Server instance created
+2025-11-26 21:34:50,955 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:34:50,955 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:34:50,955 - INFO - ============================================================
+2025-11-26 21:34:50,955 - INFO - Stock Info MCP Server starting...
+2025-11-26 21:34:50,955 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-26 21:34:50,955 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-26 21:34:50,956 - INFO - ============================================================
+2025-11-26 21:34:50,956 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:34:50,957 - INFO - Starting MCP server...
+2025-11-26 21:34:50,962 - INFO - ✅ stdio connection established
+2025-11-26 21:34:50,962 - INFO - Running server with initialization options
+2025-11-26 21:34:50,967 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-26 21:34:50,968 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x000002584B8FBED0>
+2025-11-26 21:34:50,968 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:34:50,968 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:34:50,968 - INFO - Client requested tool list
+2025-11-26 21:34:50,969 - INFO - Returning 3 tools
+2025-11-26 21:34:50,969 - DEBUG - Response sent
+2025-11-26 21:38:14,707 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:38:14,854 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:38:14,856 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:38:15,470 - DEBUG - vnii package not available
+2025-11-26 21:38:15,487 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:38:15,942 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:38:15,984 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:38:16,400 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-26 21:38:16,507 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-26 21:38:16,513 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:38:16,515 - DEBUG - interactive is False
+2025-11-26 21:38:16,515 - DEBUG - platform is win32
+2025-11-26 21:38:16,555 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:38:16,558 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-26 21:38:16,960 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-26 21:38:16,965 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-26 21:38:16,971 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:38:17,506 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-26 21:38:17,593 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:38:18,161 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-26 21:38:18,178 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-26 21:38:18,180 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-26 21:38:18,181 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-26 21:38:18,181 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-26 21:38:18,189 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-26 21:38:18,198 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-26 21:38:18,199 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-26 21:38:18,203 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-26 21:38:18,204 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-26 21:38:18,205 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-26 21:38:18,205 - INFO - ✅ VnStockHandler imported successfully
+2025-11-26 21:38:18,206 - INFO - Initializing VnStock Handler...
+2025-11-26 21:38:18,206 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-26 21:38:18,206 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-26 21:38:18,207 - INFO - MCP Server instance created
+2025-11-26 21:38:18,207 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:38:18,207 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:38:18,207 - INFO - ============================================================
+2025-11-26 21:38:18,207 - INFO - Stock Info MCP Server starting...
+2025-11-26 21:38:18,207 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-26 21:38:18,208 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-26 21:38:18,208 - INFO - ============================================================
+2025-11-26 21:38:18,208 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:38:18,209 - INFO - Starting MCP server...
+2025-11-26 21:38:18,214 - INFO - ✅ stdio connection established
+2025-11-26 21:38:18,214 - INFO - Running server with initialization options
+2025-11-26 21:38:18,219 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-26 21:38:18,220 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x000001699D66BED0>
+2025-11-26 21:38:18,220 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:38:18,221 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:38:18,221 - INFO - Client requested tool list
+2025-11-26 21:38:18,221 - INFO - Returning 3 tools
+2025-11-26 21:38:18,221 - DEBUG - Response sent
+2025-11-26 21:40:08,579 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:40:08,725 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:40:08,727 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:40:09,305 - DEBUG - vnii package not available
+2025-11-26 21:40:09,321 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:40:09,746 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:40:09,789 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:40:10,194 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-26 21:40:10,295 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-26 21:40:10,300 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:40:10,302 - DEBUG - interactive is False
+2025-11-26 21:40:10,302 - DEBUG - platform is win32
+2025-11-26 21:40:10,337 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:40:10,339 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-26 21:40:10,748 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-26 21:40:10,755 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-26 21:40:10,758 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:40:11,296 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-26 21:40:11,392 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:40:11,937 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-26 21:40:11,973 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-26 21:40:11,976 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-26 21:40:11,976 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-26 21:40:11,978 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-26 21:40:11,987 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-26 21:40:11,995 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-26 21:40:11,996 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-26 21:40:12,000 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-26 21:40:12,001 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-26 21:40:12,002 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-26 21:40:12,002 - INFO - ✅ VnStockHandler imported successfully
+2025-11-26 21:40:12,003 - INFO - Initializing VnStock Handler...
+2025-11-26 21:40:12,003 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-26 21:40:12,003 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-26 21:40:12,004 - INFO - MCP Server instance created
+2025-11-26 21:40:12,004 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:40:12,004 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:40:12,004 - INFO - ============================================================
+2025-11-26 21:40:12,004 - INFO - Stock Info MCP Server starting...
+2025-11-26 21:40:12,004 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-26 21:40:12,005 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-26 21:40:12,005 - INFO - ============================================================
+2025-11-26 21:40:12,005 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:40:12,006 - INFO - Starting MCP server...
+2025-11-26 21:40:12,011 - INFO - ✅ stdio connection established
+2025-11-26 21:40:12,011 - INFO - Running server with initialization options
+2025-11-26 21:40:12,016 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-26 21:40:12,017 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x000001DD2317BED0>
+2025-11-26 21:40:12,018 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:40:12,018 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:40:12,018 - INFO - Client requested tool list
+2025-11-26 21:40:12,018 - INFO - Returning 3 tools
+2025-11-26 21:40:12,019 - DEBUG - Response sent
+2025-11-26 21:41:23,193 - INFO - Server interrupted by user
+2025-11-26 21:52:29,174 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:52:29,333 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:52:29,336 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-26 21:52:29,933 - DEBUG - vnii package not available
+2025-11-26 21:52:29,948 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:52:30,368 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-26 21:52:30,410 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-26 21:52:30,924 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-26 21:52:31,032 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-26 21:52:31,037 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:52:31,038 - DEBUG - interactive is False
+2025-11-26 21:52:31,038 - DEBUG - platform is win32
+2025-11-26 21:52:31,074 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-26 21:52:31,076 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-26 21:52:31,527 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-26 21:52:31,533 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-26 21:52:31,536 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:52:32,141 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-26 21:52:32,248 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-26 21:52:32,921 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-26 21:52:32,936 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-26 21:52:32,938 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-26 21:52:32,938 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-26 21:52:32,939 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-26 21:52:32,946 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-26 21:52:32,954 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-26 21:52:32,955 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-26 21:52:32,959 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-26 21:52:32,961 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-26 21:52:32,962 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-26 21:52:32,962 - INFO - ✅ VnStockHandler imported successfully
+2025-11-26 21:52:32,963 - INFO - Initializing VnStock Handler...
+2025-11-26 21:52:32,963 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-26 21:52:32,963 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-26 21:52:32,963 - INFO - MCP Server instance created
+2025-11-26 21:52:32,963 - DEBUG - Registering handler for ListToolsRequest
+2025-11-26 21:52:32,964 - DEBUG - Registering handler for CallToolRequest
+2025-11-26 21:52:32,964 - INFO - ============================================================
+2025-11-26 21:52:32,964 - INFO - Stock Info MCP Server starting...
+2025-11-26 21:52:32,964 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-26 21:52:32,964 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-26 21:52:32,964 - INFO - ============================================================
+2025-11-26 21:52:32,965 - DEBUG - Using proactor: IocpProactor
+2025-11-26 21:52:32,965 - INFO - Starting MCP server...
+2025-11-26 21:52:32,970 - INFO - ✅ stdio connection established
+2025-11-26 21:52:32,971 - INFO - Running server with initialization options
+2025-11-26 21:52:32,976 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-26 21:52:32,977 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x000001AB3C69BED0>
+2025-11-26 21:52:32,977 - INFO - Processing request of type ListToolsRequest
+2025-11-26 21:52:32,977 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-26 21:52:32,977 - INFO - Client requested tool list
+2025-11-26 21:52:32,977 - INFO - Returning 3 tools
+2025-11-26 21:52:32,978 - DEBUG - Response sent
+2025-11-27 19:15:58,478 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:16:11,440 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:16:12,075 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:16:13,126 - DEBUG - vnii package not available
+2025-11-27 19:16:13,267 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:16:13,742 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-27 19:16:13,789 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:16:14,214 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-27 19:16:29,482 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-27 19:16:30,035 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:16:30,036 - DEBUG - interactive is False
+2025-11-27 19:16:30,036 - DEBUG - platform is win32
+2025-11-27 19:16:32,293 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:16:32,299 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-27 19:18:38,562 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:18:38,709 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:18:38,711 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:18:39,254 - DEBUG - vnii package not available
+2025-11-27 19:18:39,269 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:18:39,676 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-27 19:18:39,722 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:18:40,150 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-27 19:18:40,258 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-27 19:18:40,264 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:18:40,265 - DEBUG - interactive is False
+2025-11-27 19:18:40,265 - DEBUG - platform is win32
+2025-11-27 19:18:40,304 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:18:40,307 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-27 19:18:40,877 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-27 19:18:40,886 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-27 19:18:40,890 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:18:41,499 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-27 19:18:41,590 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:18:42,204 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-27 19:18:42,458 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-27 19:18:42,462 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-27 19:18:42,462 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-27 19:18:42,464 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-27 19:18:42,541 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-27 19:18:42,556 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-27 19:18:42,558 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-27 19:18:42,563 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-27 19:18:42,564 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-27 19:18:42,566 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-27 19:18:42,566 - INFO - ✅ VnStockHandler imported successfully
+2025-11-27 19:18:42,567 - INFO - Initializing VnStock Handler...
+2025-11-27 19:18:42,567 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-27 19:18:42,567 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-27 19:18:42,568 - INFO - MCP Server instance created
+2025-11-27 19:18:42,568 - DEBUG - Registering handler for ListToolsRequest
+2025-11-27 19:18:42,568 - DEBUG - Registering handler for CallToolRequest
+2025-11-27 19:18:42,568 - INFO - ============================================================
+2025-11-27 19:18:42,568 - INFO - Stock Info MCP Server starting...
+2025-11-27 19:18:42,568 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-27 19:18:42,568 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-27 19:18:42,569 - INFO - ============================================================
+2025-11-27 19:18:42,569 - DEBUG - Using proactor: IocpProactor
+2025-11-27 19:18:42,570 - INFO - Starting MCP server...
+2025-11-27 19:18:42,575 - INFO - ✅ stdio connection established
+2025-11-27 19:18:42,603 - INFO - Running server with initialization options
+2025-11-27 19:18:56,682 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:18:56,828 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:18:56,831 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:18:57,354 - DEBUG - vnii package not available
+2025-11-27 19:18:57,368 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:18:57,778 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-27 19:18:57,820 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:18:58,237 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-27 19:18:58,344 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-27 19:18:58,350 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:18:58,351 - DEBUG - interactive is False
+2025-11-27 19:18:58,351 - DEBUG - platform is win32
+2025-11-27 19:18:58,388 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:18:58,391 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-27 19:18:58,811 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-27 19:18:58,817 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-27 19:18:58,821 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:18:59,453 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-27 19:18:59,563 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:19:00,258 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-27 19:19:00,276 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-27 19:19:00,277 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-27 19:19:00,278 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-27 19:19:00,278 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-27 19:19:00,285 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-27 19:19:00,293 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-27 19:19:00,294 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-27 19:19:00,298 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-27 19:19:00,299 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-27 19:19:00,301 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-27 19:19:00,301 - INFO - ✅ VnStockHandler imported successfully
+2025-11-27 19:19:00,305 - INFO - Initializing VnStock Handler...
+2025-11-27 19:19:00,305 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-27 19:19:00,305 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-27 19:19:00,305 - INFO - MCP Server instance created
+2025-11-27 19:19:00,306 - DEBUG - Registering handler for ListToolsRequest
+2025-11-27 19:19:00,306 - DEBUG - Registering handler for CallToolRequest
+2025-11-27 19:19:00,306 - INFO - ============================================================
+2025-11-27 19:19:00,306 - INFO - Stock Info MCP Server starting...
+2025-11-27 19:19:00,306 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-27 19:19:00,306 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-27 19:19:00,307 - INFO - ============================================================
+2025-11-27 19:19:00,307 - DEBUG - Using proactor: IocpProactor
+2025-11-27 19:19:00,308 - INFO - Starting MCP server...
+2025-11-27 19:19:00,312 - INFO - ✅ stdio connection established
+2025-11-27 19:19:00,317 - INFO - Running server with initialization options
+2025-11-27 19:19:00,351 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-27 19:19:00,352 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000025F4442BED0>
+2025-11-27 19:19:00,352 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:19:00,353 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:19:00,353 - INFO - Client requested tool list
+2025-11-27 19:19:00,353 - INFO - Returning 3 tools
+2025-11-27 19:19:00,353 - DEBUG - Response sent
+2025-11-27 19:26:12,423 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:26:12,571 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:26:12,573 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:26:13,185 - DEBUG - vnii package not available
+2025-11-27 19:26:13,201 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:26:13,663 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-27 19:26:13,708 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:26:14,156 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-27 19:26:14,260 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-27 19:26:14,266 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:26:14,267 - DEBUG - interactive is False
+2025-11-27 19:26:14,267 - DEBUG - platform is win32
+2025-11-27 19:26:14,305 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:26:14,308 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-27 19:26:14,759 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-27 19:26:14,765 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-27 19:26:14,769 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:26:15,351 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-27 19:26:15,453 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:26:16,044 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-27 19:26:16,061 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-27 19:26:16,063 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-27 19:26:16,063 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-27 19:26:16,064 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-27 19:26:16,071 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-27 19:26:16,080 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-27 19:26:16,081 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-27 19:26:16,085 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-27 19:26:16,086 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-27 19:26:16,087 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-27 19:26:16,087 - INFO - ✅ VnStockHandler imported successfully
+2025-11-27 19:26:16,088 - INFO - Initializing VnStock Handler...
+2025-11-27 19:26:16,088 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-27 19:26:16,088 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-27 19:26:16,089 - INFO - MCP Server instance created
+2025-11-27 19:26:16,089 - DEBUG - Registering handler for ListToolsRequest
+2025-11-27 19:26:16,089 - DEBUG - Registering handler for CallToolRequest
+2025-11-27 19:26:16,089 - INFO - ============================================================
+2025-11-27 19:26:16,089 - INFO - Stock Info MCP Server starting...
+2025-11-27 19:26:16,089 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-27 19:26:16,089 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-27 19:26:16,090 - INFO - ============================================================
+2025-11-27 19:26:16,090 - DEBUG - Using proactor: IocpProactor
+2025-11-27 19:26:16,091 - INFO - Starting MCP server...
+2025-11-27 19:26:16,095 - INFO - ✅ stdio connection established
+2025-11-27 19:26:16,096 - INFO - Running server with initialization options
+2025-11-27 19:26:16,101 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-27 19:26:16,102 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000027EBC95BED0>
+2025-11-27 19:26:16,103 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:26:16,103 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:26:16,103 - INFO - Client requested tool list
+2025-11-27 19:26:16,103 - INFO - Returning 3 tools
+2025-11-27 19:26:16,103 - DEBUG - Response sent
+2025-11-27 19:26:18,209 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000027EBC95BD90>
+2025-11-27 19:26:18,209 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:26:18,209 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:26:18,209 - INFO - Client requested tool list
+2025-11-27 19:26:18,209 - INFO - Returning 3 tools
+2025-11-27 19:26:18,210 - DEBUG - Response sent
+2025-11-27 19:26:18,213 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000027EBC8D7100>
+2025-11-27 19:26:18,214 - INFO - Processing request of type CallToolRequest
+2025-11-27 19:26:18,214 - DEBUG - Dispatching request of type CallToolRequest
+2025-11-27 19:26:18,216 - INFO - Tool called: get_stock_info with args: {'symbol': 'FPT'}
+2025-11-27 19:26:18,216 - INFO - Fetching stock info for: FPT
+2025-11-27 19:26:18,218 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:26:18,693 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-27 19:26:18,711 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:26:19,206 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-27 19:26:19,287 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:26:19,722 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-27 19:26:19,815 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:26:20,278 - DEBUG - https://trading.vietcap.com.vn:443 "POST /api/chart/OHLCChart/gap-chart HTTP/1.1" 200 None
+2025-11-27 19:26:20,514 - ERROR - Error executing tool get_stock_info: Object of type DataFrame is not JSON serializable
+Traceback (most recent call last):
+  File "D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py", line 173, in call_tool
+    response_text = json.dumps(result, ensure_ascii=False, indent=2)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type DataFrame is not JSON serializable
+2025-11-27 19:26:20,521 - DEBUG - Response sent
+2025-11-27 19:26:20,522 - INFO - Warning: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+2025-11-27 19:26:20,526 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000027EBC8D7CE0>
+2025-11-27 19:26:20,526 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:26:20,526 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:26:20,526 - INFO - Client requested tool list
+2025-11-27 19:26:20,527 - INFO - Returning 3 tools
+2025-11-27 19:26:20,527 - DEBUG - Response sent
+2025-11-27 19:27:45,656 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:27:45,801 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:27:45,804 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:27:46,336 - DEBUG - vnii package not available
+2025-11-27 19:27:46,350 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:27:46,764 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-27 19:27:46,805 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:27:47,210 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-27 19:27:47,313 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-27 19:27:47,319 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:27:47,320 - DEBUG - interactive is False
+2025-11-27 19:27:47,320 - DEBUG - platform is win32
+2025-11-27 19:27:47,356 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:27:47,359 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-27 19:27:47,767 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-27 19:27:47,772 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-27 19:27:47,776 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:27:48,388 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-27 19:27:48,497 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:27:49,086 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-27 19:27:49,104 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-27 19:27:49,106 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-27 19:27:49,107 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-27 19:27:49,108 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-27 19:27:49,115 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-27 19:27:49,124 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-27 19:27:49,125 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-27 19:27:49,129 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-27 19:27:49,130 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-27 19:27:49,132 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-27 19:27:49,132 - INFO - ✅ VnStockHandler imported successfully
+2025-11-27 19:27:49,132 - INFO - Initializing VnStock Handler...
+2025-11-27 19:27:49,132 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-27 19:27:49,133 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-27 19:27:49,133 - INFO - MCP Server instance created
+2025-11-27 19:27:49,133 - DEBUG - Registering handler for ListToolsRequest
+2025-11-27 19:27:49,133 - DEBUG - Registering handler for CallToolRequest
+2025-11-27 19:27:49,133 - INFO - ============================================================
+2025-11-27 19:27:49,133 - INFO - Stock Info MCP Server starting...
+2025-11-27 19:27:49,134 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-27 19:27:49,134 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-27 19:27:49,134 - INFO - ============================================================
+2025-11-27 19:27:49,134 - DEBUG - Using proactor: IocpProactor
+2025-11-27 19:27:49,135 - INFO - Starting MCP server...
+2025-11-27 19:27:49,140 - INFO - ✅ stdio connection established
+2025-11-27 19:27:49,140 - INFO - Running server with initialization options
+2025-11-27 19:27:49,146 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-27 19:27:49,146 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x000002D2B880BED0>
+2025-11-27 19:27:49,147 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:27:49,147 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:27:49,147 - INFO - Client requested tool list
+2025-11-27 19:27:49,147 - INFO - Returning 3 tools
+2025-11-27 19:27:49,148 - DEBUG - Response sent
+2025-11-27 19:27:51,092 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x000002D2B880BD90>
+2025-11-27 19:27:51,093 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:27:51,093 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:27:51,093 - INFO - Client requested tool list
+2025-11-27 19:27:51,093 - INFO - Returning 3 tools
+2025-11-27 19:27:51,094 - DEBUG - Response sent
+2025-11-27 19:27:51,096 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x000002D2B8787100>
+2025-11-27 19:27:51,097 - INFO - Processing request of type CallToolRequest
+2025-11-27 19:27:51,097 - DEBUG - Dispatching request of type CallToolRequest
+2025-11-27 19:27:51,098 - INFO - Tool called: get_stock_info with args: {'symbol': 'FPT'}
+2025-11-27 19:27:51,098 - INFO - Fetching stock info for: FPT
+2025-11-27 19:27:51,099 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:27:51,784 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-27 19:27:51,824 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:27:52,487 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-27 19:27:52,527 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:27:53,192 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-27 19:27:53,231 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:27:53,847 - DEBUG - https://trading.vietcap.com.vn:443 "POST /api/chart/OHLCChart/gap-chart HTTP/1.1" 200 None
+2025-11-27 19:27:53,892 - ERROR - Error executing tool get_stock_info: Object of type DataFrame is not JSON serializable
+Traceback (most recent call last):
+  File "D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py", line 173, in call_tool
+    response_text = json.dumps(result, ensure_ascii=False, indent=2)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type DataFrame is not JSON serializable
+2025-11-27 19:27:53,894 - DEBUG - Response sent
+2025-11-27 19:27:53,894 - INFO - Warning: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+2025-11-27 19:27:53,898 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x000002D2B8787CE0>
+2025-11-27 19:27:53,898 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:27:53,898 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:27:53,898 - INFO - Client requested tool list
+2025-11-27 19:27:53,898 - INFO - Returning 3 tools
+2025-11-27 19:27:53,899 - DEBUG - Response sent
+2025-11-27 19:28:22,829 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:28:22,982 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:28:22,984 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:28:23,549 - DEBUG - vnii package not available
+2025-11-27 19:28:23,563 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:28:24,002 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-27 19:28:24,045 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:28:24,493 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-27 19:28:24,607 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-27 19:28:24,612 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:28:24,614 - DEBUG - interactive is False
+2025-11-27 19:28:24,614 - DEBUG - platform is win32
+2025-11-27 19:28:24,653 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:28:24,655 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-27 19:28:25,106 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-27 19:28:25,111 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-27 19:28:25,115 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:28:25,704 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-27 19:28:25,809 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:28:26,390 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-27 19:28:26,409 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-27 19:28:26,411 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-27 19:28:26,412 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-27 19:28:26,413 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-27 19:28:26,420 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-27 19:28:26,429 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-27 19:28:26,430 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-27 19:28:26,434 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-27 19:28:26,436 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-27 19:28:26,437 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-27 19:28:26,437 - INFO - ✅ VnStockHandler imported successfully
+2025-11-27 19:28:26,437 - INFO - Initializing VnStock Handler...
+2025-11-27 19:28:26,438 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-27 19:28:26,438 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-27 19:28:26,438 - INFO - MCP Server instance created
+2025-11-27 19:28:26,438 - DEBUG - Registering handler for ListToolsRequest
+2025-11-27 19:28:26,438 - DEBUG - Registering handler for CallToolRequest
+2025-11-27 19:28:26,438 - INFO - ============================================================
+2025-11-27 19:28:26,439 - INFO - Stock Info MCP Server starting...
+2025-11-27 19:28:26,439 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-27 19:28:26,439 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-27 19:28:26,439 - INFO - ============================================================
+2025-11-27 19:28:26,440 - DEBUG - Using proactor: IocpProactor
+2025-11-27 19:28:26,440 - INFO - Starting MCP server...
+2025-11-27 19:28:26,445 - INFO - ✅ stdio connection established
+2025-11-27 19:28:26,445 - INFO - Running server with initialization options
+2025-11-27 19:28:26,451 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-27 19:28:26,451 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x000001DB4D1ABED0>
+2025-11-27 19:28:26,452 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:28:26,452 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:28:26,452 - INFO - Client requested tool list
+2025-11-27 19:28:26,452 - INFO - Returning 3 tools
+2025-11-27 19:28:26,453 - DEBUG - Response sent
+2025-11-27 19:29:39,764 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:29:39,911 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:29:39,913 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:29:40,471 - DEBUG - vnii package not available
+2025-11-27 19:29:40,486 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:29:40,911 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-27 19:29:40,971 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:29:41,402 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-27 19:29:41,508 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-27 19:29:41,513 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:29:41,514 - DEBUG - interactive is False
+2025-11-27 19:29:41,514 - DEBUG - platform is win32
+2025-11-27 19:29:41,557 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:29:41,559 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-27 19:29:41,974 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-27 19:29:41,981 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-27 19:29:41,985 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:29:42,588 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-27 19:29:42,708 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:29:43,298 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-27 19:29:43,322 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-27 19:29:43,324 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-27 19:29:43,324 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-27 19:29:43,325 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-27 19:29:43,333 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-27 19:29:43,342 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-27 19:29:43,343 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-27 19:29:43,347 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-27 19:29:43,348 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-27 19:29:43,350 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-27 19:29:43,350 - INFO - ✅ VnStockHandler imported successfully
+2025-11-27 19:29:43,350 - INFO - Initializing VnStock Handler...
+2025-11-27 19:29:43,350 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-27 19:29:43,351 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-27 19:29:43,351 - INFO - MCP Server instance created
+2025-11-27 19:29:43,351 - DEBUG - Registering handler for ListToolsRequest
+2025-11-27 19:29:43,351 - DEBUG - Registering handler for CallToolRequest
+2025-11-27 19:29:43,351 - INFO - ============================================================
+2025-11-27 19:29:43,351 - INFO - Stock Info MCP Server starting...
+2025-11-27 19:29:43,352 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-27 19:29:43,352 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-27 19:29:43,352 - INFO - ============================================================
+2025-11-27 19:29:43,352 - DEBUG - Using proactor: IocpProactor
+2025-11-27 19:29:43,353 - INFO - Starting MCP server...
+2025-11-27 19:29:43,358 - INFO - ✅ stdio connection established
+2025-11-27 19:29:43,358 - INFO - Running server with initialization options
+2025-11-27 19:29:43,363 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-27 19:29:43,364 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000021A83C1BED0>
+2025-11-27 19:29:43,364 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:29:43,365 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:29:43,365 - INFO - Client requested tool list
+2025-11-27 19:29:43,365 - INFO - Returning 3 tools
+2025-11-27 19:29:43,365 - DEBUG - Response sent
+2025-11-27 19:29:45,654 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000021A83C1BD90>
+2025-11-27 19:29:45,655 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:29:45,655 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:29:45,655 - INFO - Client requested tool list
+2025-11-27 19:29:45,655 - INFO - Returning 3 tools
+2025-11-27 19:29:45,656 - DEBUG - Response sent
+2025-11-27 19:29:45,658 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000021A83B97100>
+2025-11-27 19:29:45,658 - INFO - Processing request of type CallToolRequest
+2025-11-27 19:29:45,658 - DEBUG - Dispatching request of type CallToolRequest
+2025-11-27 19:29:45,660 - INFO - Tool called: get_stock_info with args: {'symbol': 'FPT'}
+2025-11-27 19:29:45,660 - INFO - Fetching stock info for: FPT
+2025-11-27 19:29:45,661 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:29:46,281 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-27 19:29:46,321 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:29:46,984 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-27 19:29:47,019 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:29:47,693 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-27 19:29:47,742 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:29:48,360 - DEBUG - https://trading.vietcap.com.vn:443 "POST /api/chart/OHLCChart/gap-chart HTTP/1.1" 200 None
+2025-11-27 19:29:48,382 - ERROR - Error executing tool get_stock_info: Object of type DataFrame is not JSON serializable
+Traceback (most recent call last):
+  File "D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py", line 173, in call_tool
+    response_text = json.dumps(result, ensure_ascii=False, indent=2)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type DataFrame is not JSON serializable
+2025-11-27 19:29:48,385 - DEBUG - Response sent
+2025-11-27 19:29:48,385 - INFO - Warning: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+2025-11-27 19:29:48,388 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000021A83B97CE0>
+2025-11-27 19:29:48,388 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:29:48,388 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:29:48,389 - INFO - Client requested tool list
+2025-11-27 19:29:48,389 - INFO - Returning 3 tools
+2025-11-27 19:29:48,389 - DEBUG - Response sent
+2025-11-27 19:35:03,419 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:35:03,563 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:35:03,566 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:35:04,149 - DEBUG - vnii package not available
+2025-11-27 19:35:04,164 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:35:04,593 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-27 19:35:04,650 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:35:05,091 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-27 19:35:05,198 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-27 19:35:05,204 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:35:05,205 - DEBUG - interactive is False
+2025-11-27 19:35:05,205 - DEBUG - platform is win32
+2025-11-27 19:35:05,241 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:35:05,243 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-27 19:35:05,667 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-27 19:35:05,673 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-27 19:35:05,677 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:35:06,269 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-27 19:35:06,375 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:35:06,981 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-27 19:35:06,996 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-27 19:35:06,998 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-27 19:35:06,999 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-27 19:35:06,999 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-27 19:35:07,007 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-27 19:35:07,016 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-27 19:35:07,017 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-27 19:35:07,022 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-27 19:35:07,023 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-27 19:35:07,024 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-27 19:35:07,024 - INFO - ✅ VnStockHandler imported successfully
+2025-11-27 19:35:07,025 - INFO - Initializing VnStock Handler...
+2025-11-27 19:35:07,025 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-27 19:35:07,025 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-27 19:35:07,026 - INFO - MCP Server instance created
+2025-11-27 19:35:07,026 - DEBUG - Registering handler for ListToolsRequest
+2025-11-27 19:35:07,026 - DEBUG - Registering handler for CallToolRequest
+2025-11-27 19:35:07,026 - INFO - ============================================================
+2025-11-27 19:35:07,026 - INFO - Stock Info MCP Server starting...
+2025-11-27 19:35:07,026 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-27 19:35:07,027 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-27 19:35:07,027 - INFO - ============================================================
+2025-11-27 19:35:07,027 - DEBUG - Using proactor: IocpProactor
+2025-11-27 19:35:07,028 - INFO - Starting MCP server...
+2025-11-27 19:35:07,033 - INFO - ✅ stdio connection established
+2025-11-27 19:35:07,033 - INFO - Running server with initialization options
+2025-11-27 19:35:07,039 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-27 19:35:07,039 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x000001691168BED0>
+2025-11-27 19:35:07,040 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:35:07,040 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:35:07,040 - INFO - Client requested tool list
+2025-11-27 19:35:07,040 - INFO - Returning 3 tools
+2025-11-27 19:35:07,041 - DEBUG - Response sent
+2025-11-27 19:36:03,049 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:36:03,206 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:36:03,208 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:36:03,760 - DEBUG - vnii package not available
+2025-11-27 19:36:03,775 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:36:04,290 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-27 19:36:04,338 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:36:04,785 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-27 19:36:04,890 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-27 19:36:04,895 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:36:04,896 - DEBUG - interactive is False
+2025-11-27 19:36:04,897 - DEBUG - platform is win32
+2025-11-27 19:36:04,933 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:36:04,936 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-27 19:36:05,431 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-27 19:36:05,437 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-27 19:36:05,441 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:36:06,094 - DEBUG - https://pypi.org:443 "GET /pypi/vnstock/json HTTP/1.1" 200 29013
+2025-11-27 19:36:06,198 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:36:06,837 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-27 19:36:06,871 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-27 19:36:06,874 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-27 19:36:06,874 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-27 19:36:06,875 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-27 19:36:06,884 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-27 19:36:06,893 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-27 19:36:06,894 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-27 19:36:06,897 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-27 19:36:06,899 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-27 19:36:06,900 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-27 19:36:06,900 - INFO - ✅ VnStockHandler imported successfully
+2025-11-27 19:36:06,900 - INFO - Initializing VnStock Handler...
+2025-11-27 19:36:06,900 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-27 19:36:06,901 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-27 19:36:06,901 - INFO - MCP Server instance created
+2025-11-27 19:36:06,901 - DEBUG - Registering handler for ListToolsRequest
+2025-11-27 19:36:06,901 - DEBUG - Registering handler for CallToolRequest
+2025-11-27 19:36:06,901 - INFO - ============================================================
+2025-11-27 19:36:06,901 - INFO - Stock Info MCP Server starting...
+2025-11-27 19:36:06,902 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-27 19:36:06,902 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-27 19:36:06,902 - INFO - ============================================================
+2025-11-27 19:36:06,902 - DEBUG - Using proactor: IocpProactor
+2025-11-27 19:36:06,903 - INFO - Starting MCP server...
+2025-11-27 19:36:06,908 - INFO - ✅ stdio connection established
+2025-11-27 19:36:06,908 - INFO - Running server with initialization options
+2025-11-27 19:36:06,913 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-27 19:36:06,914 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x000002F060BCBED0>
+2025-11-27 19:36:06,914 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:36:06,915 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:36:06,915 - INFO - Client requested tool list
+2025-11-27 19:36:06,915 - INFO - Returning 3 tools
+2025-11-27 19:36:06,915 - DEBUG - Response sent
+2025-11-27 19:36:25,285 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:36:25,444 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:36:25,447 - DEBUG - Using local path: C:\Users\ASUS\.vnstock
+2025-11-27 19:36:25,993 - DEBUG - vnii package not available
+2025-11-27 19:36:26,008 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:36:26,431 - DEBUG - https://hq.vnstocks.com:443 "GET /content-delivery?context=init&html=false HTTP/1.1" 200 2659
+2025-11-27 19:36:26,473 - DEBUG - Starting new HTTPS connection (1): hq.vnstocks.com:443
+2025-11-27 19:36:26,880 - DEBUG - https://hq.vnstocks.com:443 "POST /analytics HTTP/1.1" 200 15
+2025-11-27 19:36:26,992 - DEBUG - matplotlib data path: D:\5th\TSNN_KTCN\kientap\venv\Lib\site-packages\matplotlib\mpl-data
+2025-11-27 19:36:26,998 - DEBUG - CONFIGDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:36:26,999 - DEBUG - interactive is False
+2025-11-27 19:36:26,999 - DEBUG - platform is win32
+2025-11-27 19:36:27,039 - DEBUG - CACHEDIR=C:\Users\ASUS\.matplotlib
+2025-11-27 19:36:27,042 - DEBUG - Using fontManager instance from C:\Users\ASUS\.matplotlib\fontlist-v390.json
+2025-11-27 19:36:27,464 - DEBUG - ✓ Provider registered: listing/msn -> vnstock.explorer.msn.listing.Listing
+2025-11-27 19:36:27,471 - DEBUG - ✓ Provider registered: quote/msn -> vnstock.explorer.msn.quote.Quote
+2025-11-27 19:36:27,474 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:36:32,905 - DEBUG - Starting new HTTPS connection (1): pypi.org:443
+2025-11-27 19:36:33,508 - DEBUG - https://pypi.org:443 "GET /pypi/vnai/json HTTP/1.1" 200 3018
+2025-11-27 19:36:33,543 - DEBUG - ✓ Provider registered: quote/tcbs -> vnstock.explorer.tcbs.quote.Quote
+2025-11-27 19:36:33,546 - DEBUG - ✓ Provider registered: financial/tcbs -> vnstock.explorer.tcbs.financial.Finance
+2025-11-27 19:36:33,546 - DEBUG - ✓ Provider registered: company/tcbs -> vnstock.explorer.tcbs.company.Company
+2025-11-27 19:36:33,547 - DEBUG - ✓ Provider registered: trading/tcbs -> vnstock.explorer.tcbs.trading.Trading
+2025-11-27 19:36:33,555 - DEBUG - ✓ Provider registered: quote/fmp -> vnstock.connector.fmp.quote.Quote
+2025-11-27 19:36:33,564 - DEBUG - ✓ Provider registered: listing/vci -> vnstock.explorer.vci.listing.Listing
+2025-11-27 19:36:33,568 - DEBUG - ✓ Provider registered: company/vci -> vnstock.explorer.vci.company.Company
+2025-11-27 19:36:33,569 - DEBUG - ✓ Provider registered: quote/vci -> vnstock.explorer.vci.quote.Quote
+2025-11-27 19:36:33,570 - DEBUG - ✓ Provider registered: trading/vci -> vnstock.explorer.vci.trading.Trading
+2025-11-27 19:36:33,572 - DEBUG - ✓ Provider registered: financial/vci -> vnstock.explorer.vci.financial.Finance
+2025-11-27 19:36:33,572 - INFO - ✅ VnStockHandler imported successfully
+2025-11-27 19:36:33,572 - INFO - Initializing VnStock Handler...
+2025-11-27 19:36:33,572 - INFO - ✅ VnStockHandler initialized successfully
+2025-11-27 19:36:33,573 - DEBUG - Initializing server 'stock-info-mcp-server'
+2025-11-27 19:36:33,573 - INFO - MCP Server instance created
+2025-11-27 19:36:33,573 - DEBUG - Registering handler for ListToolsRequest
+2025-11-27 19:36:33,573 - DEBUG - Registering handler for CallToolRequest
+2025-11-27 19:36:33,573 - INFO - ============================================================
+2025-11-27 19:36:33,574 - INFO - Stock Info MCP Server starting...
+2025-11-27 19:36:33,574 - INFO - Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+2025-11-27 19:36:33,574 - INFO - Script location: D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py
+2025-11-27 19:36:33,574 - INFO - ============================================================
+2025-11-27 19:36:33,575 - DEBUG - Using proactor: IocpProactor
+2025-11-27 19:36:33,575 - INFO - Starting MCP server...
+2025-11-27 19:36:33,580 - INFO - ✅ stdio connection established
+2025-11-27 19:36:33,581 - INFO - Running server with initialization options
+2025-11-27 19:36:33,586 - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-11-27 19:36:33,587 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000026C57B7BED0>
+2025-11-27 19:36:33,587 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:36:33,587 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:36:33,587 - INFO - Client requested tool list
+2025-11-27 19:36:33,588 - INFO - Returning 3 tools
+2025-11-27 19:36:33,588 - DEBUG - Response sent
+2025-11-27 19:36:35,446 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000026C57B7BD90>
+2025-11-27 19:36:35,447 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:36:35,447 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:36:35,447 - INFO - Client requested tool list
+2025-11-27 19:36:35,448 - INFO - Returning 3 tools
+2025-11-27 19:36:35,449 - DEBUG - Response sent
+2025-11-27 19:36:35,453 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000026C57AF7100>
+2025-11-27 19:36:35,453 - INFO - Processing request of type CallToolRequest
+2025-11-27 19:36:35,453 - DEBUG - Dispatching request of type CallToolRequest
+2025-11-27 19:36:35,455 - INFO - Tool called: get_stock_info with args: {'symbol': 'FPT'}
+2025-11-27 19:36:35,455 - INFO - Fetching stock info for: FPT
+2025-11-27 19:36:35,456 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:36:35,944 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-27 19:36:35,954 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:36:36,465 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-27 19:36:36,482 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:36:36,994 - DEBUG - https://trading.vietcap.com.vn:443 "POST /data-mt/graphql HTTP/1.1" 200 None
+2025-11-27 19:36:37,019 - DEBUG - Starting new HTTPS connection (1): trading.vietcap.com.vn:443
+2025-11-27 19:36:37,474 - DEBUG - https://trading.vietcap.com.vn:443 "POST /api/chart/OHLCChart/gap-chart HTTP/1.1" 200 None
+2025-11-27 19:36:37,499 - ERROR - Error executing tool get_stock_info: Object of type DataFrame is not JSON serializable
+Traceback (most recent call last):
+  File "D:\5th\TSNN_KTCN\kientap\finance_agent\mcp_servers\stock_info\stock_info.py", line 173, in call_tool
+    response_text = json.dumps(result, ensure_ascii=False, indent=2)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type DataFrame is not JSON serializable
+2025-11-27 19:36:37,502 - DEBUG - Response sent
+2025-11-27 19:36:37,502 - INFO - Warning: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+2025-11-27 19:36:37,505 - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x0000026C57AF7950>
+2025-11-27 19:36:37,505 - INFO - Processing request of type ListToolsRequest
+2025-11-27 19:36:37,505 - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-27 19:36:37,506 - INFO - Client requested tool list
+2025-11-27 19:36:37,506 - INFO - Returning 3 tools
+2025-11-27 19:36:37,506 - DEBUG - Response sent
