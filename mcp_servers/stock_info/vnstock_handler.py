@@ -1,6 +1,5 @@
-# mcp_servers/stock_info/vnstock_handler.py
 import logging
-from vnstock import Vnstock  # ← SỬA: vnstock3 thay vì vnstock
+from vnstock import Vnstock
 from datetime import datetime, timedelta
 
 logger = logging.getLogger(__name__)
@@ -24,7 +23,7 @@ class VnStockHandler:
         try:
             symbol = symbol.upper()
 
-            # ✅ Tạo Vnstock instance cho mỗi request
+            # Tạo Vnstock instance cho mỗi request
             stock = Vnstock().stock(symbol=symbol, source=self.source)
 
             # Lấy giá gần nhất
@@ -52,16 +51,15 @@ class VnStockHandler:
                     "message": f"Lỗi khi lấy giá: {str(e)}"
                 }
 
-            # ============ SỬA TỪ ĐÂY ============
             # Lấy thông tin công ty
-            company_name = symbol  # Khởi tạo mặc định
-            exchange = "N/A"  # Khởi tạo mặc định
+            company_name = symbol
+            exchange = "N/A"
 
             try:
                 listing = Vnstock().stock(symbol=symbol, source=self.source).listing
 
                 # Thử tất cả exchanges
-                company_data = None  # ← Khởi tạo
+                company_data = None
                 for exch in ['HOSE', 'HNX', 'UPCOM']:
                     try:
                         company_info = listing.symbols_by_group(exch)
@@ -80,7 +78,6 @@ class VnStockHandler:
 
             except Exception as e:
                 print(f"Error getting company info: {e}")
-            # ============ ĐẾN ĐÂY ============
 
             return {
                 "symbol": symbol,

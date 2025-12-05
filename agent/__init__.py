@@ -1,4 +1,4 @@
-# agent/__init__.py
-from .agent import StockAgent
+"""VN Stock Bot Agent Package"""
+from .agent import main
 
-__all__ = ['StockAgent']
+__all__ = ['main']
